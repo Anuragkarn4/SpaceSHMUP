@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7614068190106366613}
   - component: {fileID: 7614068190106366615}
   - component: {fileID: 7614068190106366614}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_curve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -92,7 +92,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7614068191022340130}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 7614068191090012006}
   - component: {fileID: 7614068191090012000}
   - component: {fileID: 7614068191090012007}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_piping
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -215,7 +215,7 @@ GameObject:
   - component: {fileID: 7614068191340123609}
   - component: {fileID: 7614068191340123611}
   - component: {fileID: 7614068191340123610}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_prongs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -298,7 +298,7 @@ GameObject:
   - component: {fileID: 7614068191375741734}
   - component: {fileID: 7614068191375741728}
   - component: {fileID: 7614068191375741735}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_axle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -381,7 +381,7 @@ GameObject:
   - component: {fileID: 7614068191578145649}
   - component: {fileID: 7614068191578145651}
   - component: {fileID: 7614068191578145650}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_shell
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -466,7 +466,7 @@ GameObject:
   - component: {fileID: 7614068191806405171}
   - component: {fileID: 2796816780779616576}
   - component: {fileID: 1194611673}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Enemy_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -550,7 +550,7 @@ MonoBehaviour:
   boundsType: 2
   radius: 2
   keepOnScreen: 0
-  isOnScreen: 1
+  screenLocs: 0
   camWidth: 0
   camHeight: 0
 --- !u!1 &7614068191938378697
@@ -564,7 +564,7 @@ GameObject:
   - component: {fileID: 7614068191938378698}
   - component: {fileID: 7614068191938378708}
   - component: {fileID: 7614068191938378699}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_cockpit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -647,7 +647,7 @@ GameObject:
   - component: {fileID: 7614068192043689889}
   - component: {fileID: 7614068192043689891}
   - component: {fileID: 7614068192043689890}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: enemy0_flanges
   m_TagString: Untagged
   m_Icon: {fileID: 0}

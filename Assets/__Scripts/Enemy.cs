@@ -48,4 +48,18 @@ public class Enemy : MonoBehaviour
         temPos.y -= speed * Time.deltaTime;
         pos = temPos;
     }
+
+    void OnCollisionEnter(Collision coll)
+    {
+        GameObject otherGo = coll.gameObject;
+        if (otherGo.GetComponent<ProjectileHero>() != null)
+        {
+           Destroy(otherGo);
+           Destroy(gameObject);    
+        }
+        else
+        {
+            Debug.Log("Enemy hit by non-ProjectileHero: "+ otherGo.name);
+        }
+    }
 }
