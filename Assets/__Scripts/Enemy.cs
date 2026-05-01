@@ -10,7 +10,7 @@ public class Enemy : MonoBehaviour
     public float fireRate = 0.3f;
     public float health = 10;
     public int score = 100;
-    private BoundsCheck bndCheck;
+    protected BoundsCheck bndCheck;
 
     void Awake()
     {
@@ -51,15 +51,23 @@ public class Enemy : MonoBehaviour
 
     void OnCollisionEnter(Collision coll)
     {
-        GameObject otherGo = coll.gameObject;
-        if (otherGo.GetComponent<ProjectileHero>() != null)
+        GameObject otherGO = coll.gameObject;
+        ProjectileHero p = otherGO.GetComponent<ProjectileHero>();
+        if (p!= null)
         {
-           Destroy(otherGo);
-           Destroy(gameObject);    
+            if (bndCheck.isOnScreen)
+            {
+                health -= Main. GET_WEAPON_DEFINITION (p.type).damage0nHit;
+                if (health <= 0)
+                {
+                    Destroy(this.gameObject);
+                }
+            }
+            Destroy(otherGO);
         }
         else
         {
-            Debug.Log("Enemy hit by non-ProjectileHero: "+ otherGo.name);
+             print("Enemy hit by non-ProjectileHero: " + otherGO.name);
         }
     }
 }
