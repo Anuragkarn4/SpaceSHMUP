@@ -554,6 +554,8 @@ MonoBehaviour:
   fireRate: 0.3
   health: 10
   score: 100
+  powerUpDropChance: 0.25
+  explosionPrefab: {fileID: 7673526774857831227, guid: fefe96656a48dab4fbc1d75ec5725a49, type: 3}
 --- !u!114 &4164718377051576268
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -568,6 +570,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   showingColor: 0
   blinkCompleteTime: 0
+  ignoreOnCollisionEnter: 0
 --- !u!1 &7614068191938378697
 GameObject:
   m_ObjectHideFlags: 0

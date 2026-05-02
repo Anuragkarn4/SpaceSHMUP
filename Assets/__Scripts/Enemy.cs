@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+
 [RequireComponent(typeof(BoundsCheck))]
 public class Enemy : MonoBehaviour
 {
@@ -10,13 +11,17 @@ public class Enemy : MonoBehaviour
     public float fireRate = 0.3f;
     public float health = 10;
     public int score = 100;
+    public float powerUpDropChance = 1f;
+    
+    [SerializeField]
+    protected GameObject explosionPrefab;
+    protected bool calledShipDestroyed = false;
     protected BoundsCheck bndCheck;
 
     void Awake()
     {
         bndCheck = GetComponent<BoundsCheck>();
     }
-
 
 
     public Vector3 pos
@@ -57,11 +62,21 @@ public class Enemy : MonoBehaviour
         {
             if (bndCheck.isOnScreen)
             {
-                health -= Main. GET_WEAPON_DEFINITION (p.type).damage0nHit;
+                health -= Main.GET_WEAPON_DEFINITION(p.type).damage0nHit;
                 if (health <= 0)
                 {
+                    if(!calledShipDestroyed)
+                    {
+                        calledShipDestroyed = true;
+                        Main.SHIP_DESTROYED(this);
+                    }
+                    if (explosionPrefab != null)
+                    {
+                        Instantiate(explosionPrefab, transform.position, Quaternion.identity);
+                    }
                     Destroy(this.gameObject);
                 }
+               
             }
             Destroy(otherGO);
         }
