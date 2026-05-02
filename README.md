@@ -14,3 +14,6 @@ This is a 3D space shooter game where the player controls a ship, shoots enemies
 ### Enhancement
 
 I added an **enemy explosion effect**. When an enemy is destroyed, a particle explosion appears at its position. This makes the game feel more polished and gives clear visual feedback when enemies die.
+
+To Play the game:
+https://anuragkarn4.itch.io/ak-spaceshump
